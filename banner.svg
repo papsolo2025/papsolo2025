@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 350" width="1400" height="350" role="img" aria-label="Building secure, automated cloud platforms. AWS, Terraform, Kubernetes, CI/CD, Observability">
+<rect width="1400" height="350" fill="#0c2340"/>
+<g stroke="#2e5b8f" stroke-width="1.5" fill="none" opacity="0.8">
+<line x1="97" y1="53" x2="195" y2="106"/>
+<line x1="97" y1="53" x2="150" y2="154"/>
+<line x1="195" y1="106" x2="301" y2="48"/>
+<line x1="195" y1="106" x2="265" y2="162"/>
+<line x1="301" y1="48" x2="371" y2="35"/>
+<line x1="301" y1="48" x2="398" y2="119"/>
+<line x1="150" y1="154" x2="265" y2="162"/>
+<line x1="265" y1="162" x2="398" y2="119"/>
+</g>
+<g fill="#2f6db0">
+<circle cx="97" cy="53" r="6"/>
+<circle cx="195" cy="106" r="6"/>
+<circle cx="301" cy="48" r="6"/>
+<circle cx="371" cy="35" r="6"/>
+<circle cx="398" cy="119" r="6"/>
+<circle cx="150" cy="154" r="6"/>
+<circle cx="265" cy="162" r="6"/>
+</g>
+<rect x="1259" y="102" width="62" height="5" fill="#3b8fe0"/>
+<text x="1320" y="172" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Building secure, automated cloud platforms</text>
+<text xml:space="preserve" x="1320" y="218" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#7fb0e6">AWS   ·   Terraform   ·   Kubernetes   ·   CI/CD   ·   Observability</text>
+</svg>
