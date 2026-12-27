@@ -1,6 +1,7 @@
 ![Building secure, automated cloud platforms](banner.svg)
 
-Hi, I'm Solomon Atta 👋
+## Hi, I'm Solomon Atta 👋
+
 Cloud and DevOps engineer based in Vancouver, BC. I work across platform engineering, site reliability, DevSecOps and FinOps.
 
 I build cloud platforms as code, keep them secure and reliable, and make their costs visible and owned: Terraform and AWS, CI/CD, Kubernetes, monitoring and incident response, and the cost practices that keep a cloud bill honest.
@@ -43,8 +44,9 @@ Before Northwind I built and ran a full DevOps environment on AWS, spread across
 
 ### Tools I use
 
-AWS, Terraform (modules and HCP Terraform), Kubernetes and EKS, Helm, Jenkins, GitHub Actions, Ansible, Python, SQL (Athena and DuckDB), Prometheus, Alertmanager, Grafana, SonarQube, Trivy, Gitleaks, FOCUS
+AWS (EKS, EC2, RDS, S3, Lambda, IAM, KMS, Athena, Glue), Terraform (modules and HCP Terraform), Kubernetes, Helm, Docker, Jenkins, GitHub Actions, Ansible, Nexus, Python, SQL (Athena and DuckDB), Prometheus, Alertmanager, Grafana, SonarQube, Trivy, Gitleaks, FOCUS
 
 ### Get in touch
 
 I'm open to Cloud, DevOps, Platform, Site Reliability (SRE), DevSecOps and FinOps roles, contract or permanent, in Vancouver or remote.
+You can reach me on [LinkedIn](https://www.linkedin.com/in/solomon-atta-76754647/)
